@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta Tags Essenciais -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="SonoClinica - Clínica de Fonoaudiologia profissional. Avaliação auditiva, aparelhos auditivos, reabilitação de linguagem e saúde vocal. Equipe especializada e tecnologia de ponta.">
+    <meta name="keywords" content="fonoaudiologia, saúde auditiva, aparelhos auditivos, avaliação auditiva, fonoaudiólogo, terapia de linguagem">
+    <meta name="author" content="SonoClinica">
+    <meta name="theme-color" content="#A91D3A">
+    
+    <!-- Open Graph (Redes Sociais) -->
+    <meta property="og:title" content="SonoClinica - Clínica de Fonoaudiologia Profissional">
+    <meta property="og:description" content="Avaliação auditiva especializada, aparelhos auditivos e reabilitação com equipe altamente qualificada.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🎙️</text></svg>">
+    
+    <title>SonoClinica - Clínica de Fonoaudiologia Profissional | Avaliação Auditiva</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <!-- TELA DE CARREGAMENTO -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-container">
+            <div class="loading-logo">🎙️</div>
+            <h1 class="loading-title">SonoClinica</h1>
+            <p class="loading-subtitle">Carregando sua experiência...</p>
+            
+            <div class="loading-animation">
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+                <p class="loading-percent">0%</p>
+            </div>
+            
+            <!-- ANIMAÇÃO COM ONDAS SONORAS -->
+            <div class="sound-waves">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <p class="loading-text">Por favor, aguarde...</p>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon" aria-label="Logo SonoClinica">🎙️</span>
+                    <div class="logo-info">
+                        <span class="logo-text">SonoClinica</span>
+                        <span class="logo-subtitle">Fonoaudiologia Profissional</span>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <button class="menu-toggle" id="menuToggle">☰</button>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                        <li><a href="#equipe" class="nav-link">Equipe</a></li>
+                        <li><a href="#contato" class="nav-link">Contato</a></li>
+                        <li><a href="#localizacao" class="nav-link">Localização</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Sua Saúde Auditiva é Nossa Prioridade</h1>
+            <p class="hero-subtitle">Fonoaudiologia especializada com tecnologia de ponta</p>
+            <button class="btn btn-primary" onclick="document.getElementById('servicos').scrollIntoView({behavior: 'smooth'})">
+                Conheça Nossos Serviços
+            </button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1631217b5f8f14c1d4f74f3d3c3c3c3c?w=600&h=600&fit=crop" alt="Profissional de Fonoaudiologia" class="hero-img">
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre a SonoClinica</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>A SonoClinica é uma instituição dedicada ao diagnóstico, tratamento e reabilitação de distúrbios da audição e da linguagem.</p>
+                    <p>Com uma equipe multidisciplinar altamente qualificada e equipamentos de última geração, oferecemos atendimento personalizado e humanizado para todas as idades.</p>
+                    <ul class="about-list">
+                        <li>✓ Profissionais certificados e experientes</li>
+                        <li>✓ Tecnologia avançada em diagnóstico</li>
+                        <li>✓ Atendimento acolhedor e personalizado</li>
+                        <li>✓ Programas de reabilitação eficazes</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=600&fit=crop" alt="Clínica Profissional" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="service-card" onclick="toggleServiceDetails(0)">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1584308666744-24d5f400f6f1?w=400&h=250&fit=crop" alt="Avaliação Audiológica">
+                    </div>
+                    <div class="service-icon">🔊</div>
+                    <h3>Avaliação Audiológica</h3>
+                    <p>Testes completos de audição com equipamento de ponta para diagnóstico preciso.</p>
+                    <div class="service-details" id="details-0">
+                        <ul>
+                            <li>Audiometria tonal e vocal</li>
+                            <li>Timpanometria</li>
+                            <li>Teste de fala em ruído</li>
+                            <li>Avaliação de equilíbrio</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" onclick="toggleServiceDetails(1)">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1631217b5f8f14c1d4f74f3d3c3c3c3c?w=400&h=250&fit=crop" alt="Aparelhos Auditivos">
+                    </div>
+                    <div class="service-icon">👂</div>
+                    <h3>Aparelhos Auditivos</h3>
+                    <p>Seleção, adaptação e acompanhamento de aparelhos auditivos modernos.</p>
+                    <div class="service-details" id="details-1">
+                        <ul>
+                            <li>Seleção de aparelhos</li>
+                            <li>Adaptação personalizada</li>
+                            <li>Treinamento de uso</li>
+                            <li>Manutenção e suporte</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" onclick="toggleServiceDetails(2)">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1576091160398-112ba8d25d1d?w=400&h=250&fit=crop" alt="Terapia Fonoaudiológica">
+                    </div>
+                    <div class="service-icon">🎯</div>
+                    <h3>Terapia Fonoaudiológica</h3>
+                    <p>Programas de reabilitação para distúrbios da fala e linguagem.</p>
+                    <div class="service-details" id="details-2">
+                        <ul>
+                            <li>Reabilitação de fala</li>
+                            <li>Tratamento de afasia</li>
+                            <li>Terapia de voz</li>
+                            <li>Disfagia e deglutição</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" onclick="toggleServiceDetails(3)">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1587654380646-0f3f1a6cd05c?w=400&h=250&fit=crop" alt="Fonoaudiologia Infantil">
+                    </div>
+                    <div class="service-icon">👶</div>
+                    <h3>Fonoaudiologia Infantil</h3>
+                    <p>Avaliação e tratamento especializado para crianças em desenvolvimento.</p>
+                    <div class="service-details" id="details-3">
+                        <ul>
+                            <li>Triagem auditiva neonatal</li>
+                            <li>Acompanhamento do desenvolvimento</li>
+                            <li>Tratamento de desvios</li>
+                            <li>Estimulação de linguagem</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" onclick="toggleServiceDetails(4)">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=250&fit=crop" alt="Implante Coclear">
+                    </div>
+                    <div class="service-icon">🦴</div>
+                    <h3>Implante Coclear</h3>
+                    <p>Avaliação, seleção e acompanhamento de candidatos para implante coclear.</p>
+                    <div class="service-details" id="details-4">
+                        <ul>
+                            <li>Avaliação de candidatos</li>
+                            <li>Acompanhamento pré-cirúrgico</li>
+                            <li>Ativação e programação</li>
+                            <li>Reabilitação pós-implante</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" onclick="toggleServiceDetails(5)">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400&h=250&fit=crop" alt="Videofluoroscopia">
+                    </div>
+                    <div class="service-icon">🔬</div>
+                    <h3>Videofluoroscopia</h3>
+                    <p>Exame dinâmico para avaliação da deglutição com máxima precisão.</p>
+                    <div class="service-details" id="details-5">
+                        <ul>
+                            <li>Análise da deglutição</li>
+                            <li>Avaliação de aspiração</li>
+                            <li>Orientações terapêuticas</li>
+                            <li>Acompanhamento caso a caso</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato - Agende Sua Consulta</h2>
+            <p class="section-subtitle">Resposta rápida garantida! Escolha o melhor canal para entrar em contato.</p>
+            
+            <div class="cta-buttons">
+                <a href="https://wa.me/5585985045112" class="btn btn-whatsapp" target="_blank">
+                    💬 Conversar no WhatsApp
+                </a>
+                <a href="tel:+5585985045112" class="btn btn-phone">
+                    📞 Ligar Agora
+                </a>
+                <a href="mailto:contato@sonoclinica.com" class="btn btn-email">
+                    📧 Enviar Email
+                </a>
+            </div>
+
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div class="info-text">
+                            <h3>Telefone</h3>
+                            <p><strong>(85) 9 8504-5112</strong></p>
+                            <p><strong>(85) 9 8504-5112</strong> (WhatsApp)</p>
+                            <p style="font-size: 12px; opacity: 0.8;">Atendimento direto com agendador - Fortaleza</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div class="info-text">
+                            <h3>Email</h3>
+                            <p><strong>contato@sonoclinica.com.br</strong></p>
+                            <p><strong>agendamento@sonoclinica.com.br</strong></p>
+                            <p style="font-size: 12px; opacity: 0.8;">Resposta em até 2 horas</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div class="info-text">
+                            <h3>Horário de Atendimento</h3>
+                            <p><strong>Segunda a Sexta:</strong> 7h - 20h</p>
+                            <p><strong>Sábado:</strong> 8h - 15h</p>
+                            <p style="font-size: 12px; opacity: 0.8;">Atendimento contínuo sem intervalo</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h3>Endereço</h3>
+                            <p><strong>Centro de Fortaleza</strong></p>
+                            <p><strong>Fortaleza - CE</strong></p>
+                            <p style="font-size: 12px; opacity: 0.8;">Localização comercial estratégica</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contato-form" id="contatoForm">
+                    <h3 style="margin-bottom: 20px; color: #A91D3A;">Formulário de Contato</h3>
+                    
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" placeholder="Seu nome completo" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone/WhatsApp *</label>
+                            <input type="tel" id="telefone" placeholder="(11) 9 9999-8888" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="servico">Serviço de Interesse *</label>
+                        <select id="servico" required>
+                            <option value="">-- Selecione um serviço --</option>
+                            <option value="auditiva">Avaliação Audiológica</option>
+                            <option value="aparelhos">Aparelhos Auditivos</option>
+                            <option value="fono">Terapia Fonoaudiológica</option>
+                            <option value="infantil">Fonoaudiologia Infantil</option>
+                            <option value="implante">Implante Coclear</option>
+                            <option value="video">Videofluoroscopia</option>
+                            <option value="consulta">Consulta Geral</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Sua Mensagem</label>
+                        <textarea id="mensagem" placeholder="Deixe-nos saber como podemos ajudá-lo..." rows="6"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem Agora</button>
+                    <p style="font-size: 12px; color: #999; margin-top: 12px;">Garantimos a confidencialidade de seus dados.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="localizacao" id="localizacao">
+        <div class="container">
+            <h2 class="section-title">Nossa Localização</h2>
+            <div class="mapa-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.3119577449535!2d-46.6560324!3d-23.5505199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce46e14b5a5805%3A0x3b7a4b9c8d9e1f2a!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1676543210000" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTEMUNIOS -->
+    <section class="testimonios">
+        <div class="container">
+            <h2 class="section-title">O que Nossos Pacientes Dizem</h2>
+            
+            <!-- TABLET COM SCROLL INTERATIVO -->
+            <div class="tablet-scroll-container" id="tabletScrollContainer">
+                <div class="tablet-wrapper" id="tabletWrapper">
+                    <div class="tablet" id="interactiveTablet">
+                        <div class="tablet-header">
+                            <div class="tablet-status-bar">
+                                <span class="time">9:41</span>
+                                <div class="status-icons">
+                                    <span>📶</span>
+                                    <span>📡</span>
+                                    <span>🔋</span>
+                                </div>
+                            </div>
+                            <div class="tablet-title">
+                                <h3>SonoClinica Reviews</h3>
+                                <p>Pacientes Satisfeitos</p>
+                            </div>
+                        </div>
+                        <div class="tablet-body" id="tabletBody">
+                            <!-- Comentários serão inseridos aqui via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARDS DE TESTEMUNHOS -->
+            <div class="testimonios-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Maria Silva">
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Excelente atendimento! A equipe é muito profissional e atenciosa. Minha audição melhorou muito!"</p>
+                    <p class="testimonial-author">- Maria Silva, 52 anos</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="João Santos">
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Meu filho melhorou significativamente com a terapia. Muito obrigado SonoClinica!"</p>
+                    <p class="testimonial-author">- João Santos, pai</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Ana Costa">
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Ambiente acolhedor e profissionais super qualificados. Recomendo!"</p>
+                    <p class="testimonial-author">- Ana Costa, 45 anos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EQUIPE PROFISSIONAL -->
+    <section class="equipe" id="equipe">
+        <div class="container">
+            <h2 class="section-title">Nossa Equipe de Profissionais</h2>
+            <div class="equipe-grid">
+                <div class="equipe-card">
+                    <div class="equipe-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=350&fit=crop" alt="Dra. Fernanda Silva">
+                        <div class="equipe-overlay">
+                            <p>Fonoaudióloga Especialista</p>
+                        </div>
+                    </div>
+                    <h3>Dra. Fernanda Silva</h3>
+                    <p class="equipe-specialidade">Fonoaudiologia Clínica</p>
+                    <p class="equipe-bio">15 anos de experiência em diagnóstico e reabilitação auditiva</p>
+                </div>
+
+                <div class="equipe-card">
+                    <div class="equipe-image">
+                        <img src="https://images.unsplash.com/photo-1562883676-8c6fbf067705?w=300&h=350&fit=crop" alt="Dra. Beatriz Costa">
+                        <div class="equipe-overlay">
+                            <p>Fonoaudióloga Especialista</p>
+                        </div>
+                    </div>
+                    <h3>Dra. Beatriz Costa</h3>
+                    <p class="equipe-specialidade">Fonoaudiologia Pediátrica</p>
+                    <p class="equipe-bio">12 anos trabalhando com crianças e desenvolvimento da linguagem</p>
+                </div>
+
+                <div class="equipe-card">
+                    <div class="equipe-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=350&fit=crop" alt="Dra. Carolina Mendes">
+                        <div class="equipe-overlay">
+                            <p>Fonoaudióloga Especialista</p>
+                        </div>
+                    </div>
+                    <h3>Dra. Carolina Mendes</h3>
+                    <p class="equipe-specialidade">Audiologia e Implante Coclear</p>
+                    <p class="equipe-bio">10 anos de experiência em seleção e adaptação de aparelhos auditivos</p>
+                </div>
+
+                <div class="equipe-card">
+                    <div class="equipe-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=350&fit=crop" alt="Dra. Patricia Oliveira">
+                        <div class="equipe-overlay">
+                            <p>Fonoaudióloga Especialista</p>
+                        </div>
+                    </div>
+                    <h3>Dra. Patricia Oliveira</h3>
+                    <p class="equipe-specialidade">Deglutição e Disfagia</p>
+                    <p class="equipe-bio">8 anos especializando em avaliação e tratamento da deglutição</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <!-- SEÇÃO 1: SOBRE -->
+                <div class="footer-section">
+                    <h3>🎙️ SonoClinica</h3>
+                    <p>Clínica especializada em fonoaudiologia com 15+ anos de experiência.</p>
+                    <div class="footer-badges">
+                        <span class="badge">✓ CREFONO Registrado</span>
+                        <span class="badge">✓ CRM Completo</span>
+                    </div>
+                </div>
+
+                <!-- SEÇÃO 2: LINKS RÁPIDOS -->
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">🏠 Home</a></li>
+                        <li><a href="#servicos">🔊 Serviços</a></li>
+                        <li><a href="#equipe">👨‍⚕️ Equipe</a></li>
+                        <li><a href="#contato">📞 Contato</a></li>
+                        <li><a href="#localizacao">📍 Localização</a></li>
+                    </ul>
+                </div>
+
+                <!-- SEÇÃO 3: CONTATO DIRETO -->
+                <div class="footer-section">
+                    <h3>Contato Direto</h3>
+                    <div class="footer-contact">
+                        <p>📱 <a href="tel:1199999999" class="contact-link">(11) 9 9999-9999</a></p>
+                        <p>💬 <a href="https://wa.me/5511999999999" class="contact-link" target="_blank">WhatsApp da Clínica</a></p>
+                        <p>📧 <a href="mailto:contato@sonoclinica.com" class="contact-link">contato@sonoclinica.com</a></p>
+                        <p>🕐 Seg-Sex: 8h-18h | Sab: 9h-13h</p>
+                    </div>
+                </div>
+
+                <!-- SEÇÃO 4: REDES SOCIAIS -->
+                <div class="footer-section">
+                    <h3>Siga-nos</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-link" title="Facebook">f</a>
+                        <a href="#" class="social-link" title="Instagram">📷</a>
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="WhatsApp">💬</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERTIFICAÇÕES E CREDIBILIDADE -->
+            <div class="footer-certifications">
+                <div class="certification-item">
+                    <span class="cert-icon">✓</span>
+                    <span>Profissionais com Especialização</span>
+                </div>
+                <div class="certification-item">
+                    <span class="cert-icon">✓</span>
+                    <span>Tecnologia de Ponta</span>
+                </div>
+                <div class="certification-item">
+                    <span class="cert-icon">✓</span>
+                    <span>Atendimento Humanizado</span>
+                </div>
+                <div class="certification-item">
+                    <span class="cert-icon">✓</span>
+                    <span>Sigilo Profissional Garantido</span>
+                </div>
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 SonoClinica. Todos os direitos reservados.</p>
+                <p class="footer-disclaimer">Desenvolvido com ❤️ para sua saúde auditiva | <a href="#politica">Política de Privacidade</a> | <a href="#termos">Termos de Uso</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

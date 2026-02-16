@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="🎙️ SonoClinica - Clínica de Fonoaudiologia">
+    <meta property="og:description" content="Avaliação profissional, equipe especializada e localização acessível">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1631217b052e59550b0c2f2167b2dbb3d70e8c69?w=1200&h=630&fit=crop">
+    <title>🎙️ SonoClinica - Link para Instagram</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #A91D3A 0%, #0F1B4C 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            color: #A91D3A;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .link-box {
+            background: #f9f9f9;
+            border: 2px solid #e0e0e0;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            user-select: all;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            color: #333;
+            word-break: break-all;
+            cursor: text;
+            transition: all 0.3s ease;
+        }
+
+        .link-box:hover {
+            background: #f0f0f0;
+            border-color: #A91D3A;
+        }
+
+        .button {
+            background: linear-gradient(135deg, #A91D3A 0%, #0F1B4C 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(169, 29, 58, 0.3);
+        }
+
+        .button:active {
+            transform: translateY(0);
+        }
+
+        .bio-section {
+            background: #FFF3E0;
+            border-left: 4px solid #A91D3A;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .bio-section-title {
+            color: #A91D3A;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .bio-box {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: monospace;
+            font-size: 13px;
+            margin-bottom: 10px;
+            user-select: all;
+            color: #333;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .qr-section {
+            text-align: center;
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .qr-container {
+            width: 250px;
+            height: 250px;
+            margin: 0 auto 15px;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .qr-text {
+            color: #666;
+            font-size: 13px;
+        }
+
+        .instructions {
+            background: #E3F2FD;
+            border-left: 4px solid #0F1B4C;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .instructions-title {
+            color: #0F1B4C;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .instructions ol {
+            margin-left: 20px;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .instructions li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background: #fff9c4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+            color: #A91D3A;
+        }
+
+        .divider {
+            height: 1px;
+            background: #e0e0e0;
+            margin: 30px 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .feature-card {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .feature-text {
+            font-size: 13px;
+            color: #666;
+            font-weight: 600;
+        }
+
+        .footer {
+            background: #f0f0f0;
+            padding: 20px 30px;
+            text-align: center;
+            color: #666;
+            font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .content {
+                padding: 25px 20px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .button {
+                width: 100%;
+                margin-right: 0;
+            }
+        }
+
+        .success-message {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #10B981;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            animation: slideIn 0.3s ease;
+            z-index: 1000;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                transform: translateX(400px);
+            }
+        }
+
+        .success-message.fade-out {
+            animation: fadeOut 0.3s ease forwards;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎙️ SonoClinica</h1>
+            <p>Clínica de Fonoaudiologia</p>
+        </div>
+
+        <div class="content">
+            <!-- LINKS PRINCIPAIS -->
+            <div class="section">
+                <div class="section-title">🔗 Links para Compartilhar</div>
+
+                <div>
+                    <strong style="color: #333; display: block; margin-bottom: 10px;">Site Principal (Recomendado):</strong>
+                    <div class="link-box" id="mainLink">
+Carregando link...
+                    </div>
+                    <button class="button" onclick="copyLink('main')">📋 Copiar Link</button>
+                </div>
+            </div>
+
+            <!-- SEÇÃO QR CODE -->
+            <div class="section">
+                <div class="section-title">📱 QR Code para Instagram Stories</div>
+                <div class="qr-section">
+                    <div class="qr-container" id="qrcodeContainer"></div>
+                    <div class="qr-text">Escaneie com seu celular para acessar o site</div>
+                </div>
+            </div>
+
+            <!-- BIO PARA INSTAGRAM -->
+            <div class="bio-section">
+                <div class="bio-section-title">📝 Bio para Instagram</div>
+                <p style="margin-bottom: 12px;">Copie este texto para a sua bio:</p>
+                <div class="bio-box" id="bioText">
+🎙️ Clínica de Fonoaudiologia
+👨‍⚕️ Equipe Especializada
+🩺 Avaliação Profissional
+📍 Localização Acessível
+
+[Seu link aqui]
+                </div>
+                <button class="button" onclick="copyLink('bio')">📋 Copiar Bio</button>
+            </div>
+
+            <!-- INSTRUÇÕES -->
+            <div class="instructions">
+                <div class="instructions-title">📋 Como Usar no Instagram:</div>
+                <ol>
+                    <li>Copie o <span class="highlight">Link Principal</span> acima</li>
+                    <li>Vá ao seu perfil do Instagram → <strong>Editar perfil</strong></li>
+                    <li>Cole o link no campo <strong>"Website"</strong></li>
+                    <li>Adicione o QR Code aos seus Stories (screenshot da imagem acima)</li>
+                    <li>Use a bio fornecida para descrever sua clínica</li>
+                    <li>Chame atenção: <span class="highlight">"Clique no link da bio!" 👆"</span></li>
+                </ol>
+            </div>
+
+            <!-- CALL-TO-ACTION -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📸</div>
+                    <div class="feature-text">Compartilhe no Stories</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📢</div>
+                    <div class="feature-text">Mention no Reels</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💌</div>
+                    <div class="feature-text">Direct para clientes</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <div class="feature-text">Comentários sobre serviços</div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- DICAS EXTRAS -->
+            <div class="section">
+                <div class="section-title">💡 Dicas de Marketing</div>
+                <ul style="margin-left: 20px; color: #666; line-height: 1.8; font-size: 14px;">
+                    <li>Compartilhe o QR Code em Stories com stickers interativos</li>
+                    <li>Crie Reels mostrando o site funcionando</li>
+                    <li>Use "Clique no link da bio" em chamadas</li>
+                    <li>Responda DMs com o link do site</li>
+                    <li>Coloque o link em conteúdos que levam ao agendamento</li>
+                    <li>Atualize regularmente os destaques com fotos da equipe</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>✨ Site profissional, responsivo e otimizado para redes sociais</p>
+        </div>
+    </div>
+
+    <!-- QR Code Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script>
+        // Detecta o protocolo, hostname e porta
+        const protocol = window.location.protocol;
+        const hostname = window.location.hostname;
+        const port = window.location.port ? ':' + window.location.port : '';
+        
+        // Cria o link do site principal
+        const mainLink = `${protocol}//${hostname}${port}/index.html`;
+        
+        // Atualiza a caixa de link
+        document.getElementById('mainLink').textContent = mainLink;
+
+        // Atualiza a bio com o link
+        document.getElementById('bioText').textContent = `🎙️ Clínica de Fonoaudiologia
+👨‍⚕️ Equipe Especializada
+🩺 Avaliação Profissional
+📍 Localização Acessível
+⏰ Horários Flexíveis
+
+${mainLink}`;
+
+        // Gera o QR Code
+        const qrcodeDiv = document.getElementById('qrcodeContainer');
+        const qrcode = new QRCode(qrcodeDiv, {
+            text: mainLink,
+            width: 250,
+            height: 250,
+            correctLevel: QRCode.CorrectLevel.H,
+            colorDark: '#A91D3A',
+            colorLight: '#ffffff'
+        });
+
+        // Função para copiar
+        function copyLink(type) {
+            let text = '';
+            let label = '';
+
+            if (type === 'main') {
+                text = mainLink;
+                label = 'Link';
+            } else if (type === 'bio') {
+                text = document.getElementById('bioText').textContent;
+                label = 'Bio';
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showSuccess(`${label} copiado com sucesso! ✓`);
+                });
+            } else {
+                // Fallback para navegadores antigos
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showSuccess(`${label} copiado com sucesso! ✓`);
+            }
+        }
+
+        // Função para mostrar mensagem de sucesso
+        function showSuccess(message) {
+            const msg = document.createElement('div');
+            msg.className = 'success-message';
+            msg.textContent = message;
+            document.body.appendChild(msg);
+
+            setTimeout(() => {
+                msg.classList.add('fade-out');
+                setTimeout(() => msg.remove(), 300);
+            }, 3000);
+        }
+
+        // Log no console
+        console.log('%c🎙️ SonoClinica', 'font-size: 20px; color: #A91D3A; font-weight: bold;');
+        console.log('%cLink principal: ' + mainLink, 'color: #0F1B4C; font-size: 12px;');
+        console.log('%cQR Code gerado com sucesso!', 'color: #10B981; font-size: 12px;');
+    </script>
+</body>
+</html>
